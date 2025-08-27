@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rexi Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900">
+  <header class="bg-blue-600 text-white p-4 text-center text-2xl font-bold">
+    Rexi Store
+  </header>
+
+  <main class="flex flex-col items-center mt-10">
+    <div class="bg-white shadow-md rounded-2xl p-6 w-80 text-center">
+      <img src="https://via.placeholder.com/250" alt="Produk" class="rounded-xl mx-auto mb-4">
+      <h2 class="text-xl font-semibold mb-2">Produk Spesial</h2>
+      <p class="text-gray-700 mb-4">Harga: <span class="font-bold text-green-600">Rp2.000</span></p>
+      
+      <button 
+        onclick="document.getElementById('payment').classList.remove('hidden')"
+        class="bg-blue-500 text-white px-4 py-2 rounded-xl hover:bg-blue-700">
+        Beli Sekarang
+      </button>
+    </div>
+
+    <!-- Payment Section -->
+    <div id="payment" class="hidden mt-6 bg-white shadow-lg rounded-2xl p-6 w-96">
+      <h3 class="text-lg font-semibold mb-2">Pilih Metode Pembayaran</h3>
+      
+      <div class="mb-4">
+        <p class="font-semibold">QRIS</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=RexiStorePembayaranQRIS" 
+             alt="QRIS" class="mx-auto my-2 rounded-xl">
+      </div>
+      
+      <div class="mb-4">
+        <p class="font-semibold">DANA</p>
+        <p class="text-sm text-gray-600">Kirim ke: <span class="font-bold">08XXXXXXXXXX</span></p>
+      </div>
+
+      <button 
+        onclick="window.location.href='https://www.mediafire.com/file/tt5c4g6at4nlwq4/APK_AUTO_SV.apk/file'"
+        class="bg-green-500 text-white px-4 py-2 rounded-xl hover:bg-green-700">
+        Konfirmasi & Download
+      </button>
+    </div>
+  </main>
+
+  <footer class="text-center text-gray-600 mt-10 p-4">
+    &copy; 2025 Rexi Store
+  </footer>
+</body>
+</html>
